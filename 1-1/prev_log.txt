@@ -1,0 +1,13 @@
+72e2cf9 test: 대안 추천 실험 스크립트 추가 (scripts/eval_recommend.py)
+- 식단 10개 × 프로필 3개를 실행 중인 추천 서버에 보내 자동 채점
+- 대안별: 영양 재계산·열량 범위·60% 하한·예산·알레르기 근거·중복·정렬, 감량 목표 방향
+- 추가: 선호 음식 유무 비교, 같은 요청 3번 반복 일관성
+- 결과는 eval-results/ (Git 제외)에 CSV와 요약 Markdown으로 저장
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01LKnCsNyAoMRq2R2MqMtupx
+
+df4021b Merge pull request #5 from soogguang/meal-recommendation
+Meal recommendation
+0185979 fix: 대안 카드에서 빈 사진 칸 제거
+
